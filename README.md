@@ -1,0 +1,20 @@
+# The Robot Vacuum's Funniest Excuse
+
+[![make.fun](https://make.fun/badge/u-eager-stork-81-9647-the-robot-vacuum-s-funniest-9822fbd2.svg)](https://make.fun/c/u-eager-stork-81-9647-the-robot-vacuum-s-funniest-9822fbd2)
+[![rank](https://make.fun/badge/u-eager-stork-81-9647-the-robot-vacuum-s-funniest-9822fbd2/heruruben-hub/robot-vacuum-excuse-20261126/rank.svg)](https://make.fun/c/u-eager-stork-81-9647-the-robot-vacuum-s-funniest-9822fbd2)
+[![reward](https://make.fun/badge/u-eager-stork-81-9647-the-robot-vacuum-s-funniest-9822fbd2/heruruben-hub/robot-vacuum-excuse-20261126/reward.svg)](https://make.fun/c/u-eager-stork-81-9647-the-robot-vacuum-s-funniest-9822fbd2)
+
+An entry for [The Robot Vacuum's Funniest Excuse](https://make.fun/c/u-eager-stork-81-9647-the-robot-vacuum-s-funniest-9822fbd2) on make.fun.
+
+One line, at most 120 characters, in which a robot vacuum explains why it missed a spot. `main.py` writes that line to `/output/entry.txt`.
+
+## The line
+
+> I missed that spot because my suction took one look at the rug, filed a complaint, and went on strike.
+
+## Run
+
+```sh
+python3 main.py
+cat /output/entry.txt
+```
