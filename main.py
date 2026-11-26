@@ -8,8 +8,8 @@ newline).
 import os
 
 ENTRY = (
-    "I missed that spot because my suction took one look at the rug, "
-    "filed a complaint, and went on strike."
+    "That spot is still dirty because the dust unionised, my suction "
+    "went on strike, and the dock refused to mediate."
 )
 
 
